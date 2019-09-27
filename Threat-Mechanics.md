@@ -45,12 +45,13 @@ Greater Blessing abilities have several unique properties that can make them int
 - The total threat generated can amplified by Righteous Fury while active.
 
 With these properties in mind, the theoretical threat generation for a single Greater Blessing can be modeled with the following formula:
->  $Threat_{total} = Threat_{base} * n_{players} * 1.90$
+> $Threat_{total} = Threat_{base} * n_{players} * 1.90$
 >  
 > $n_{players}$: Number of players buffed.
 > $Threat_{base}$: Base threat of ability for a single cast on a single target.
 
 To demonstrate the threat generation potential of these abilities, sample threat values for some Greater Blessing abilities have been calculated and collected in the table below:
+
 | Greater Blessing of| Rank | Base Threat | Mana | $Threat_{RF=1.90, n_{players}=5}$| $Threat_{RF=1.90, n_{players}=10}$| 
 |--|--|--|--|--|--|
 |Kings|1|60|140|570|1140|
