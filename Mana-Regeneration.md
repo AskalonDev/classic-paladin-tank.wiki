@@ -1,5 +1,7 @@
 This section goes over mana regeneration sources available to paladin tanks.
 
+### Seal/Judgement of Wisdom
+
 The largest source of mana regeneration comes from Seal and Judgement of Wisdom.
 
 Seal and Judgement of Wisdom both energize you with mana when they proc, however, their underlying mechanics vary significantly.
