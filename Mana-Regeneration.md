@@ -1,0 +1,1 @@
+This section goes over mana regeneration sources available to paladin tanks.
