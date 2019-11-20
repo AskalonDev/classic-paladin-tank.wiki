@@ -58,3 +58,57 @@ Judgement of Wisdom has a 50% chance to proc from your attacks and certain spell
 
 **Chart of MP5 for Seal/Judgement of Wisdom** <br>
 ![](https://raw.githubusercontent.com/AskalonDev/classic-paladin-tank/master/assets/latex/Seal%20%26%20Judgment%20of%20Wisdom%20Mana%20Regeneration.png) <br>
+
+***
+
+# Consumables
+
+**Instant Regeneration Mana Consumables**
+<br>
+
+|Item|Range|Average|Cooldown (seconds)|MP5|Cooldown Slot|
+|--|--|--|--|--|--|
+|Major Mana Potion|1350-2250|1800|120|75|Battle|
+|Superior Mana Potion|900-1500|1200|120|50|Battle|
+|Dark Rune|900-1500|1200|120|50|Secondary|
+|Demonic Rune|900-1500|1200|120|50|Secondary|
+|Night Dragon’s Breath|394-456|425|120|17|Secondary|
+
+<br>
+
+**Passive Regeneration Mana Consumables**
+
+|Item|Duration|MP5|
+|---|---|---|
+|Mageblood Potion|1 hour|12|
+|Brilliant Mana Oil|1 hour|12|
+|Lesser Mana Oil|1 hour|8|
+|Nightfin Soup|10 minutes|8|
+
+
+***
+
+# Spirit
+Spirit can provide significantly high passive mana regeneration, however, it should not be relied upon as a consistent source of mana. Protection paladins heavily rely upon mana-based abilities for threat generation and mitigation, so it is unlikely that spirit mana regeneration will have a significant uptime during encounters, unless the paladin has run out of mana.
+
+Spirit mana regeneration operates under a Five-Second Rule (FSR):
+* After using any mana-consuming ability, spirit mana regen is disabled and a five-second timer begins.
+* After five seconds have elapsed, spirit mana regen will resume.
+* Using any mana-consuming during the timer will reset it.
+
+When spirit mana regeneration is active, it restores mana every 2 seconds, and is dependent upon your level and your Spirit stat. The MP2 formula only applies towards level 60 paladins and may not accurately reflect spirit regen at lower levels.<br>
+
+![](https://raw.githubusercontent.com/AskalonDev/classic-paladin-tank/master/assets/latex/spirit_mp2.png) <br>
+
+The MP2 can be translated to MP5 to make it easier to interpret.<br> 
+
+![](https://raw.githubusercontent.com/AskalonDev/classic-paladin-tank/master/assets/latex/spirit_mp5.png)<br>
+
+The chart below demonstrates spirit mana regeneration at different Spirit values. <br>
+
+![](https://raw.githubusercontent.com/AskalonDev/classic-paladin-tank/master/assets/latex/Spirit%20Mana%20Regeneration.png)<br>
+
+
+
+<br>
+
