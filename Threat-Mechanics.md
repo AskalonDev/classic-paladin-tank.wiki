@@ -58,8 +58,15 @@ To demonstrate the threat generation potential of these abilities, sample threat
 | Greater Blessing of| Rank | Base Threat | Mana | Threat_{RF=1.90, n_{players}=5}| Threat_{RF=1.90, n_{players}=10}| 
 |--|--|--|--|--|--|
 |Kings|1|60|140|570|1140|
-|Sanctuary|1|60|270|570|1140|
+|Light|1|60|260|570|1140|
 |Might|1|52|220|494|988|
+|Might|2|60|260|570|1140|
+|Salvation|1|60|16% Base Mana|570|1140|
+|Sanctuary|1|60|270|570|1140|
+|Wisdom|1|0|230|0|0|
+|Wisdom|2|0|250|0|0|
+
+
 
 <br>
 
